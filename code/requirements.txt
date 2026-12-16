@@ -1,0 +1,10 @@
+openai>=1.60
+pillow
+numpy
+pandas
+scipy
+statsmodels
+pingouin>=0.7
+krippendorff
+matplotlib
+anthropic  # optional: count_tokens_claude.py only

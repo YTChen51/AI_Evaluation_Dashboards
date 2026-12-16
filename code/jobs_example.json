@@ -1,0 +1,23 @@
+{
+  "_comment": "Example for run_parallel_local.py. Replace the URLs, model id and key-file paths. Keep key files outside the repository (one line, the key only). Budget = the server's total context (llama.cpp shares it across slots) minus a margin.",
+  "servers": [
+    {"base_url": "http://SERVER-A:PORT/v1", "key_file": "/path/outside/repo/server_a.key",
+     "model": "SERVED-MODEL-ID (see GET /v1/models)", "budget": 500000, "workers": 3},
+    {"base_url": "http://SERVER-B:PORT/v1", "key_file": "/path/outside/repo/server_b.key",
+     "model": "SERVED-MODEL-ID (see GET /v1/models)", "budget": 500000, "workers": 3}
+  ],
+  "home": {
+    "dashboard_5_hungermap": 0, "dashboard_4_state_malnutrition": 0, "dashboard_3_FAO_consumption": 0,
+    "dashboard_2_Fortification": 1, "dashboard_7_target_tracking": 1, "dashboard_1_Foodsystem": 1,
+    "dashboard_6_landscape": 1
+  },
+  "common_args": ["--strict-ids", "--max-tokens", "32768"],
+  "output_reserve": 20000,
+  "conditions": [
+    {"label": "MODEL-LABEL_t0", "runs": [1], "args": ["--temperature", "0"], "server": "home"},
+    {"label": "MODEL-LABEL", "runs": [1, 2, 3, 4, 5],
+     "args": ["--temperature", "1.0", "--top-p", "0.95", "--top-k", "20", "--min-p", "0.05",
+              "--seed", "1", "--seed-per-run"], "server": "home"},
+    {"label": "MODEL-LABEL_t0", "runs": [2], "args": ["--temperature", "0"], "server": "other"}
+  ]
+}

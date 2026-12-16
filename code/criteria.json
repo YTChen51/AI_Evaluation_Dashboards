@@ -1,0 +1,367 @@
+{
+  "_note": "Reconstructed from Table 1 of the manuscript (the original criteria.json was not committed). 'criteria' is the flat list read by both evaluation scripts; 'items' carries the hierarchy used in analysis.",
+  "criteria": [
+    "Evidence - Platform Goals and Scope: Clarity of purpose: The dashboard clearly states its primary goals and objectives.",
+    "Evidence - Platform Goals and Scope: Measurement of the outcome: The dashboard defines how it measures success or progress towards its claimed goals and these metrics are relevant and easy to understand.",
+    "Evidence - Platform Goals and Scope: Relevance of information: Data and information in the dashboard sufficiently support the claimed goals of the dashboard. For example, there is sufficient description and reasonable justification provided for each indicator/variable.",
+    "Evidence - Data Quality - Transparency: Data source documentation: All the data presented in the dashboard is accompanied by a clear description of data sources/links/references and definition of variables.",
+    "Evidence - Data Quality - Transparency: Data scope: The dashboard provides information on data on population coverage/representativeness, timeframe, and sampling design.",
+    "Evidence - Data Quality - Transparency: Data collection methodology: The dashboard clarifies data collection methods: surveys, cohorts, census, surveillance, or estimated from statistical models.",
+    "Evidence - Data Quality - Standardization: The dashboard enables comparison of data across multiple dimensions: temporal (time), spatial (geographical locations), and across different indicators/variables.",
+    "Evidence - Data Quality - Standardization: The dashboard provides clear information on measurements and calibration methods, if any. The measurement unit is clearly provided and is uniform for data in the same category.",
+    "Evidence - Data Quality - Standardization: The dashboard specifies the geospatial granularity at which data can be viewed and analyzed, including global, national, regional (state/province/region), local (village/city/town), and down to the postal code level.",
+    "Evidence - Data Quality - Standardization: The dashboard specifies the temporal granularity at which data can be viewed and analyzed, including daily, weekly, monthly, quarterly, and yearly.",
+    "Evidence - Data Quality - Granularity: The dashboard allows for data to be viewed at multiple geospatial levels and offers the ability to drill down into finer geographical subdivisions from the selected level.",
+    "Evidence - Data Quality - Granularity: The dashboard allows for data to be viewed at multiple temporal levels and offers the ability to drill down within the chosen temporal scope.",
+    "Evidence - Data Quality - Granularity: Demographic aspects: The dashboard can be broken down by specific characteristics, such as sex, age, race, education, income, urban/rural residence, occupation, etc.",
+    "Evidence - Data Quality - Granularity: Nutrition aspects: The dashboard provides data that can be disaggregated by specific nutrition aspects, including individual nutrients, food items, food groups, and dietary patterns.",
+    "Evidence - Data Quality - Completeness: Missing data is uniformly denoted across the dashboard using standard labels such as \"Missing\", \"NA\", \"None\" or \"Not available\".",
+    "Evidence - Data Quality - Completeness: The dashboard provides an explicit definition and explanations for the occurrence of any missing data.",
+    "Evidence - Data Quality - Completeness: The dashboard quantifies and presents the amount and percentage of missing data for each variable, including temporal and geospatial references.",
+    "Efficiency - Platform Capability: The dashboard includes a data portal that allows users to explore, review and download selected data in commonly used tabular formats.",
+    "Efficiency - Platform Capability: The dashboard includes a tutorial to walk users through the entire platform (e.g., informative pop-ups, a tutorial video).",
+    "Efficiency - Platform Capability: The dashboard includes sufficient reference material, publications that related to the topics in the platform, information on the methodologies for building a dashboard and handling the data.",
+    "Efficiency - Platform Capability: The dashboard has the flexibility to incorporate more data.",
+    "Efficiency - Platform Capability: The dashboard provides the last updated date.",
+    "Efficiency - Visualization Quality - Readability: The dashboard provides adequate and appropriate visualizations to demonstrate different features of the data like data distribution, geographical distributions, time trends, quality, quantity listing, and relationship of the data. (Is the visualization made easier to read than a table?)",
+    "Efficiency - Visualization Quality - Readability: The dashboard provides a sufficient description for each visualization with adequate details on the context of the data.",
+    "Efficiency - Visualization Quality - Readability: The visualizations have clear titles, axis labels, figure legends, logical data units and intervals, and geographical boundaries, to avoid clutter and confusion.",
+    "Efficiency - Visualization Quality - Readability: Colors used should effectively represent different values or categories of data, with logical progression or clear distinctions between different data points.",
+    "Efficiency - Visualization Quality - Readability: The visualizations use effective and accessible color schemes (including those with color vision deficiencies.) and font sizes.",
+    "Efficiency - Visualization Quality - Readability: The visualizations are available in high resolution.",
+    "Efficiency - Visualization Quality - Interactivity: The dashboard includes interactive features such as tooltips, zooming, and scrolling to enhance user engagement and data exploration.",
+    "Efficiency - Visualization Quality - Interactivity: The dashboard includes dropdown menus with multiple indicators for selecting data sets or categories.",
+    "Efficiency - Visualization Quality - Interactivity: The dashboard includes dropdown menus that allow selection based on different levels of detail (e.g., regional vs. national data), gender, or sub-population with different social-economic status.",
+    "Efficiency - Visualization Quality - Interactivity: The dashboard provides a visualization download option that supports downloading visuals at specified zoom levels, with applied filters or highlighted features.",
+    "Emphasis - Platform Accessibility: The dashboard is within the top results in search engines (e.g., Google, Bing) and follows SEO guidelines (keywords present, text highlightable, fast loading).",
+    "Emphasis - Platform Accessibility: The platform is user-friendly and allows users to easily navigate and explore data and visualizations according to ADA website compliance (e.g., text readable, alt-text on hovering over images, headers present).",
+    "Emphasis - Dashboard Comprehension: The dashboard visualizations effectively highlight key textual information, markers, reference lines, common trends, and patterns, including numerical summaries such as means, medians, outliers, and specific events that emphasize critical points or areas.",
+    "Emphasis - Dashboard Comprehension: The dashboard has a good storytelling strategy with a clear focus on the main points, ensuring that contextual information is provided either directly within the visualization or through accompanying text, which is essential for understanding the full narrative behind the data.",
+    "Emphasis - Dashboard Comprehension: There are clear and logical flows and connections between visualizations, multi-panel plots, and embedded descriptions, effectively illustrating the relationships between different visuals or variable categories.",
+    "Emphasis - Dashboard Comprehension: The dashboard offers meaningful comparisons between groups, time periods, and geographic locations using visualizations.",
+    "Ethics - Platform Conflicts of Interest - Conflicts of Interest: Funding sources and roles of funders are clearly stated.",
+    "Ethics - Platform Conflicts of Interest - Conflicts of Interest: Roles of all contributors to the dashboard are clearly described.",
+    "Ethics - Responsible Conduct: The dashboard explicitly highlights responsibilities to the public, funders, research subjects, research team colleagues, and other statisticians or statistics practitioners according to ASA Guidelines.",
+    "Ethics - Visualization Integrity: The numbers in tables and figures correspond to each other. If any calculations or selections happen, make sure there is an explanation for the data manipulation.",
+    "Ethics - Visualization Integrity: The method of data representation (e.g., proportional symbols, choropleth mapping, bar, lines) should be consistent and appropriate for the type of data (categorical, ordered, continuous) being displayed.",
+    "Ethics - Contacts and Communication: The dashboard includes contact information for questions, suggestions and feedback.",
+    "Ethics - Contacts and Communication: The dashboard requests information from users and provides a password-protected working environment."
+  ],
+  "items": [
+    {
+      "id": 1,
+      "principle": "Evidence",
+      "indicator": "Platform Goals and Scope",
+      "sub_indicator": "Platform Goals and Scope",
+      "text": "Clarity of purpose: The dashboard clearly states its primary goals and objectives."
+    },
+    {
+      "id": 2,
+      "principle": "Evidence",
+      "indicator": "Platform Goals and Scope",
+      "sub_indicator": "Platform Goals and Scope",
+      "text": "Measurement of the outcome: The dashboard defines how it measures success or progress towards its claimed goals and these metrics are relevant and easy to understand."
+    },
+    {
+      "id": 3,
+      "principle": "Evidence",
+      "indicator": "Platform Goals and Scope",
+      "sub_indicator": "Platform Goals and Scope",
+      "text": "Relevance of information: Data and information in the dashboard sufficiently support the claimed goals of the dashboard. For example, there is sufficient description and reasonable justification provided for each indicator/variable."
+    },
+    {
+      "id": 4,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Transparency",
+      "text": "Data source documentation: All the data presented in the dashboard is accompanied by a clear description of data sources/links/references and definition of variables."
+    },
+    {
+      "id": 5,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Transparency",
+      "text": "Data scope: The dashboard provides information on data on population coverage/representativeness, timeframe, and sampling design."
+    },
+    {
+      "id": 6,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Transparency",
+      "text": "Data collection methodology: The dashboard clarifies data collection methods: surveys, cohorts, census, surveillance, or estimated from statistical models."
+    },
+    {
+      "id": 7,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Standardization",
+      "text": "The dashboard enables comparison of data across multiple dimensions: temporal (time), spatial (geographical locations), and across different indicators/variables."
+    },
+    {
+      "id": 8,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Standardization",
+      "text": "The dashboard provides clear information on measurements and calibration methods, if any. The measurement unit is clearly provided and is uniform for data in the same category."
+    },
+    {
+      "id": 9,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Standardization",
+      "text": "The dashboard specifies the geospatial granularity at which data can be viewed and analyzed, including global, national, regional (state/province/region), local (village/city/town), and down to the postal code level."
+    },
+    {
+      "id": 10,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Standardization",
+      "text": "The dashboard specifies the temporal granularity at which data can be viewed and analyzed, including daily, weekly, monthly, quarterly, and yearly."
+    },
+    {
+      "id": 11,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Granularity",
+      "text": "The dashboard allows for data to be viewed at multiple geospatial levels and offers the ability to drill down into finer geographical subdivisions from the selected level."
+    },
+    {
+      "id": 12,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Granularity",
+      "text": "The dashboard allows for data to be viewed at multiple temporal levels and offers the ability to drill down within the chosen temporal scope."
+    },
+    {
+      "id": 13,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Granularity",
+      "text": "Demographic aspects: The dashboard can be broken down by specific characteristics, such as sex, age, race, education, income, urban/rural residence, occupation, etc."
+    },
+    {
+      "id": 14,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Granularity",
+      "text": "Nutrition aspects: The dashboard provides data that can be disaggregated by specific nutrition aspects, including individual nutrients, food items, food groups, and dietary patterns."
+    },
+    {
+      "id": 15,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Completeness",
+      "text": "Missing data is uniformly denoted across the dashboard using standard labels such as \"Missing\", \"NA\", \"None\" or \"Not available\"."
+    },
+    {
+      "id": 16,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Completeness",
+      "text": "The dashboard provides an explicit definition and explanations for the occurrence of any missing data."
+    },
+    {
+      "id": 17,
+      "principle": "Evidence",
+      "indicator": "Data Quality",
+      "sub_indicator": "Completeness",
+      "text": "The dashboard quantifies and presents the amount and percentage of missing data for each variable, including temporal and geospatial references."
+    },
+    {
+      "id": 18,
+      "principle": "Efficiency",
+      "indicator": "Platform Capability",
+      "sub_indicator": "Platform Capability",
+      "text": "The dashboard includes a data portal that allows users to explore, review and download selected data in commonly used tabular formats."
+    },
+    {
+      "id": 19,
+      "principle": "Efficiency",
+      "indicator": "Platform Capability",
+      "sub_indicator": "Platform Capability",
+      "text": "The dashboard includes a tutorial to walk users through the entire platform (e.g., informative pop-ups, a tutorial video)."
+    },
+    {
+      "id": 20,
+      "principle": "Efficiency",
+      "indicator": "Platform Capability",
+      "sub_indicator": "Platform Capability",
+      "text": "The dashboard includes sufficient reference material, publications that related to the topics in the platform, information on the methodologies for building a dashboard and handling the data."
+    },
+    {
+      "id": 21,
+      "principle": "Efficiency",
+      "indicator": "Platform Capability",
+      "sub_indicator": "Platform Capability",
+      "text": "The dashboard has the flexibility to incorporate more data."
+    },
+    {
+      "id": 22,
+      "principle": "Efficiency",
+      "indicator": "Platform Capability",
+      "sub_indicator": "Platform Capability",
+      "text": "The dashboard provides the last updated date."
+    },
+    {
+      "id": 23,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Readability",
+      "text": "The dashboard provides adequate and appropriate visualizations to demonstrate different features of the data like data distribution, geographical distributions, time trends, quality, quantity listing, and relationship of the data. (Is the visualization made easier to read than a table?)"
+    },
+    {
+      "id": 24,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Readability",
+      "text": "The dashboard provides a sufficient description for each visualization with adequate details on the context of the data."
+    },
+    {
+      "id": 25,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Readability",
+      "text": "The visualizations have clear titles, axis labels, figure legends, logical data units and intervals, and geographical boundaries, to avoid clutter and confusion."
+    },
+    {
+      "id": 26,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Readability",
+      "text": "Colors used should effectively represent different values or categories of data, with logical progression or clear distinctions between different data points."
+    },
+    {
+      "id": 27,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Readability",
+      "text": "The visualizations use effective and accessible color schemes (including those with color vision deficiencies.) and font sizes."
+    },
+    {
+      "id": 28,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Readability",
+      "text": "The visualizations are available in high resolution."
+    },
+    {
+      "id": 29,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Interactivity",
+      "text": "The dashboard includes interactive features such as tooltips, zooming, and scrolling to enhance user engagement and data exploration."
+    },
+    {
+      "id": 30,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Interactivity",
+      "text": "The dashboard includes dropdown menus with multiple indicators for selecting data sets or categories."
+    },
+    {
+      "id": 31,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Interactivity",
+      "text": "The dashboard includes dropdown menus that allow selection based on different levels of detail (e.g., regional vs. national data), gender, or sub-population with different social-economic status."
+    },
+    {
+      "id": 32,
+      "principle": "Efficiency",
+      "indicator": "Visualization Quality",
+      "sub_indicator": "Interactivity",
+      "text": "The dashboard provides a visualization download option that supports downloading visuals at specified zoom levels, with applied filters or highlighted features."
+    },
+    {
+      "id": 33,
+      "principle": "Emphasis",
+      "indicator": "Platform Accessibility",
+      "sub_indicator": "Platform Accessibility",
+      "text": "The dashboard is within the top results in search engines (e.g., Google, Bing) and follows SEO guidelines (keywords present, text highlightable, fast loading)."
+    },
+    {
+      "id": 34,
+      "principle": "Emphasis",
+      "indicator": "Platform Accessibility",
+      "sub_indicator": "Platform Accessibility",
+      "text": "The platform is user-friendly and allows users to easily navigate and explore data and visualizations according to ADA website compliance (e.g., text readable, alt-text on hovering over images, headers present)."
+    },
+    {
+      "id": 35,
+      "principle": "Emphasis",
+      "indicator": "Dashboard Comprehension",
+      "sub_indicator": "Dashboard Comprehension",
+      "text": "The dashboard visualizations effectively highlight key textual information, markers, reference lines, common trends, and patterns, including numerical summaries such as means, medians, outliers, and specific events that emphasize critical points or areas."
+    },
+    {
+      "id": 36,
+      "principle": "Emphasis",
+      "indicator": "Dashboard Comprehension",
+      "sub_indicator": "Dashboard Comprehension",
+      "text": "The dashboard has a good storytelling strategy with a clear focus on the main points, ensuring that contextual information is provided either directly within the visualization or through accompanying text, which is essential for understanding the full narrative behind the data."
+    },
+    {
+      "id": 37,
+      "principle": "Emphasis",
+      "indicator": "Dashboard Comprehension",
+      "sub_indicator": "Dashboard Comprehension",
+      "text": "There are clear and logical flows and connections between visualizations, multi-panel plots, and embedded descriptions, effectively illustrating the relationships between different visuals or variable categories."
+    },
+    {
+      "id": 38,
+      "principle": "Emphasis",
+      "indicator": "Dashboard Comprehension",
+      "sub_indicator": "Dashboard Comprehension",
+      "text": "The dashboard offers meaningful comparisons between groups, time periods, and geographic locations using visualizations."
+    },
+    {
+      "id": 39,
+      "principle": "Ethics",
+      "indicator": "Platform Conflicts of Interest",
+      "sub_indicator": "Conflicts of Interest",
+      "text": "Funding sources and roles of funders are clearly stated."
+    },
+    {
+      "id": 40,
+      "principle": "Ethics",
+      "indicator": "Platform Conflicts of Interest",
+      "sub_indicator": "Conflicts of Interest",
+      "text": "Roles of all contributors to the dashboard are clearly described."
+    },
+    {
+      "id": 41,
+      "principle": "Ethics",
+      "indicator": "Responsible Conduct",
+      "sub_indicator": "Responsible Conduct",
+      "text": "The dashboard explicitly highlights responsibilities to the public, funders, research subjects, research team colleagues, and other statisticians or statistics practitioners according to ASA Guidelines."
+    },
+    {
+      "id": 42,
+      "principle": "Ethics",
+      "indicator": "Visualization Integrity",
+      "sub_indicator": "Visualization Integrity",
+      "text": "The numbers in tables and figures correspond to each other. If any calculations or selections happen, make sure there is an explanation for the data manipulation."
+    },
+    {
+      "id": 43,
+      "principle": "Ethics",
+      "indicator": "Visualization Integrity",
+      "sub_indicator": "Visualization Integrity",
+      "text": "The method of data representation (e.g., proportional symbols, choropleth mapping, bar, lines) should be consistent and appropriate for the type of data (categorical, ordered, continuous) being displayed."
+    },
+    {
+      "id": 44,
+      "principle": "Ethics",
+      "indicator": "Contacts and Communication",
+      "sub_indicator": "Contacts and Communication",
+      "text": "The dashboard includes contact information for questions, suggestions and feedback."
+    },
+    {
+      "id": 45,
+      "principle": "Ethics",
+      "indicator": "Contacts and Communication",
+      "sub_indicator": "Contacts and Communication",
+      "text": "The dashboard requests information from users and provides a password-protected working environment."
+    }
+  ]
+}

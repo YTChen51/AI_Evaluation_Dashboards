@@ -1,0 +1,92 @@
+dashboard,sub_indicator,expert_score_x2,expert_score_1to5,gpt4o_published_table4
+dashboard_1_Foodsystem,Platform Goals and Scope,9.58,4.79,8.67
+dashboard_2_Fortification,Platform Goals and Scope,9.58,4.79,8.67
+dashboard_3_FAO_consumption,Platform Goals and Scope,9.08,4.54,8.67
+dashboard_5_hungermap,Platform Goals and Scope,8.42,4.21,8.67
+dashboard_4_state_malnutrition,Platform Goals and Scope,9.0,4.5,8.44
+dashboard_6_landscape,Platform Goals and Scope,9.33,4.665,8.67
+dashboard_7_target_tracking,Platform Goals and Scope,7.58,3.79,8.33
+dashboard_1_Foodsystem,Transparency,8.56,4.28,9.0
+dashboard_2_Fortification,Transparency,7.44,3.72,9.11
+dashboard_3_FAO_consumption,Transparency,8.0,4.0,7.44
+dashboard_5_hungermap,Transparency,8.78,4.39,9.22
+dashboard_4_state_malnutrition,Transparency,6.11,3.055,7.67
+dashboard_6_landscape,Transparency,7.11,3.555,8.33
+dashboard_7_target_tracking,Transparency,6.11,3.055,8.33
+dashboard_1_Foodsystem,Standardization,9.08,4.54,8.75
+dashboard_2_Fortification,Standardization,8.17,4.085,9.33
+dashboard_3_FAO_consumption,Standardization,8.08,4.04,8.08
+dashboard_5_hungermap,Standardization,7.33,3.665,8.75
+dashboard_4_state_malnutrition,Standardization,7.75,3.875,7.92
+dashboard_6_landscape,Standardization,7.67,3.835,8.08
+dashboard_7_target_tracking,Standardization,6.83,3.415,8.0
+dashboard_1_Foodsystem,Granularity,6.13,3.065,8.0
+dashboard_2_Fortification,Granularity,4.93,2.465,8.17
+dashboard_3_FAO_consumption,Granularity,7.33,3.665,7.75
+dashboard_5_hungermap,Granularity,6.0,3.0,7.83
+dashboard_4_state_malnutrition,Granularity,4.53,2.265,6.92
+dashboard_6_landscape,Granularity,4.33,2.165,7.25
+dashboard_7_target_tracking,Granularity,4.07,2.035,7.33
+dashboard_1_Foodsystem,Completeness,4.83,2.415,8.0
+dashboard_2_Fortification,Completeness,4.67,2.335,9.0
+dashboard_3_FAO_consumption,Completeness,3.75,1.875,6.78
+dashboard_5_hungermap,Completeness,5.92,2.96,8.0
+dashboard_4_state_malnutrition,Completeness,4.25,2.125,6.78
+dashboard_6_landscape,Completeness,5.67,2.835,7.22
+dashboard_7_target_tracking,Completeness,4.58,2.29,7.56
+dashboard_1_Foodsystem,Platform Capability,7.89,3.945,9.27
+dashboard_2_Fortification,Platform Capability,9.22,4.61,9.6
+dashboard_3_FAO_consumption,Platform Capability,7.78,3.89,8.6
+dashboard_5_hungermap,Platform Capability,4.11,2.055,8.87
+dashboard_4_state_malnutrition,Platform Capability,5.67,2.835,7.93
+dashboard_6_landscape,Platform Capability,8.44,4.22,7.87
+dashboard_7_target_tracking,Platform Capability,5.56,2.78,7.93
+dashboard_1_Foodsystem,Readability,9.0,4.5,8.89
+dashboard_2_Fortification,Readability,7.93,3.965,9.17
+dashboard_3_FAO_consumption,Readability,7.27,3.635,8.44
+dashboard_5_hungermap,Readability,7.67,3.835,8.94
+dashboard_4_state_malnutrition,Readability,7.2,3.6,8.33
+dashboard_6_landscape,Readability,7.2,3.6,8.17
+dashboard_7_target_tracking,Readability,5.73,2.865,8.39
+dashboard_1_Foodsystem,Interactivity,9.0,4.5,9.0
+dashboard_2_Fortification,Interactivity,8.39,4.195,9.42
+dashboard_3_FAO_consumption,Interactivity,6.56,3.28,8.42
+dashboard_5_hungermap,Interactivity,6.89,3.445,8.17
+dashboard_4_state_malnutrition,Interactivity,8.61,4.305,7.92
+dashboard_6_landscape,Interactivity,5.78,2.89,7.42
+dashboard_7_target_tracking,Interactivity,6.33,3.165,7.92
+dashboard_1_Foodsystem,Platform Accessibility,8.92,4.46,9.0
+dashboard_2_Fortification,Platform Accessibility,8.42,4.21,9.0
+dashboard_3_FAO_consumption,Platform Accessibility,7.17,3.585,8.17
+dashboard_5_hungermap,Platform Accessibility,8.0,4.0,8.67
+dashboard_4_state_malnutrition,Platform Accessibility,7.92,3.96,8.17
+dashboard_6_landscape,Platform Accessibility,6.92,3.46,7.83
+dashboard_7_target_tracking,Platform Accessibility,6.83,3.415,8.17
+dashboard_1_Foodsystem,Dashboard Comprehension,7.67,3.835,8.58
+dashboard_2_Fortification,Dashboard Comprehension,8.2,4.1,8.92
+dashboard_3_FAO_consumption,Dashboard Comprehension,6.27,3.135,8.0
+dashboard_5_hungermap,Dashboard Comprehension,7.2,3.6,8.58
+dashboard_4_state_malnutrition,Dashboard Comprehension,6.73,3.365,7.92
+dashboard_6_landscape,Dashboard Comprehension,6.4,3.2,7.83
+dashboard_7_target_tracking,Dashboard Comprehension,5.47,2.735,8.0
+dashboard_1_Foodsystem,Conflicts of Interest,7.0,3.5,10.0
+dashboard_2_Fortification,Conflicts of Interest,7.5,3.75,9.67
+dashboard_3_FAO_consumption,Conflicts of Interest,6.67,3.335,8.5
+dashboard_5_hungermap,Conflicts of Interest,5.17,2.585,9.5
+dashboard_4_state_malnutrition,Conflicts of Interest,6.5,3.25,8.5
+dashboard_6_landscape,Conflicts of Interest,5.5,2.75,8.33
+dashboard_7_target_tracking,Conflicts of Interest,5.0,2.5,9.0
+dashboard_1_Foodsystem,Responsible Conduct,9.33,4.665,9.33
+dashboard_2_Fortification,Responsible Conduct,9.17,4.585,10.0
+dashboard_3_FAO_consumption,Responsible Conduct,6.17,3.085,9.0
+dashboard_5_hungermap,Responsible Conduct,6.5,3.25,9.67
+dashboard_4_state_malnutrition,Responsible Conduct,7.83,3.915,9.0
+dashboard_6_landscape,Responsible Conduct,6.17,3.085,8.67
+dashboard_7_target_tracking,Responsible Conduct,7.5,3.75,9.0
+dashboard_1_Foodsystem,Contacts and Communication,8.33,4.165,8.67
+dashboard_2_Fortification,Contacts and Communication,5.67,2.835,8.67
+dashboard_3_FAO_consumption,Contacts and Communication,5.67,2.835,8.17
+dashboard_5_hungermap,Contacts and Communication,7.33,3.665,8.5
+dashboard_4_state_malnutrition,Contacts and Communication,6.67,3.335,7.67
+dashboard_6_landscape,Contacts and Communication,7.0,3.5,7.67
+dashboard_7_target_tracking,Contacts and Communication,6.67,3.335,8.33
